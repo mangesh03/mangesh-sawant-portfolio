@@ -178,7 +178,7 @@ export const StartProjectModal: React.FC<StartProjectModalProps> = ({
                     required
                     value={email}
                     onChange={(e) => setEmail(e.target.value)}
-                    placeholder="you@company.com"
+                    placeholder="name@company.com"
                     className="px-3 py-2 rounded-lg bg-[#111720] border border-[#202c3d] text-white text-xs focus:outline-none focus:border-[#ccff00]"
                   />
                 </div>
